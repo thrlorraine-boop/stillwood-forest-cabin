@@ -1,6 +1,6 @@
 # STILLWOOD · Forest Cabin
 
-![STILLWOOD · Forest Cabin](docs/preview.png)
+![STILLWOOD · Forest Cabin](docs/preview.jpg)
 
 森林中的乡间小屋，可自由环顾的实时 Three.js 场景。
 
