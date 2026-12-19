@@ -2,6 +2,8 @@
 
 ![STILLWOOD · Forest Cabin](docs/preview.jpg)
 
+> **Scene Showcase / 场景展示**：[Watch on Douyin](https://v.douyin.com/VORslO7-S1I/)
+
 森林中的乡间小屋，可自由环顾的实时 Three.js 场景。
 
 直接用现代浏览器打开本目录的 `index.html` 即可。Three.js、字体及全部场景代码已经嵌入 HTML；树叶、木纹和水面贴图在本地生成，无需网络。
